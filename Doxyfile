@@ -1,0 +1,31 @@
+# ==============================================================================
+# Doxyfile for Rabbit Hole Pathfinding
+# ==============================================================================
+
+# --- Project Identity ---
+PROJECT_NAME           = "Rabbit Hole Pathfinding"
+PROJECT_BRIEF          = "Empirical complexity analysis of BFS and DFS in procedural mazes"
+
+# --- Input & Output Setup ---
+# Le decimos exactamente qué carpetas leer y dónde guardar el HTML
+INPUT                  = include src README.md
+OUTPUT_DIRECTORY       = docs
+USE_MDFILE_AS_MAINPAGE = README.md
+RECURSIVE              = YES
+
+# --- Extraction Rules ---
+# Queremos que extraiga todo, incluso tus métodos y variables privadas
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+
+# --- Output Formats ---
+# Solo queremos la página web. Apagamos LaTeX para que la generación sea instantánea.
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+
+# --- Source Code Aesthetics ---
+# Doxygen incluirá tu código fuente formateado en la página para poder leerlo ahí mismo
+SOURCE_BROWSER         = YES
+INLINE_SOURCES         = NO
+STRIP_CODE_COMMENTS    = YES

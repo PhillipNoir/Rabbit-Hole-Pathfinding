@@ -67,3 +67,7 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Doxygen generated docs (we only keep the Doxyfile, the user can generate the HTML themselves)
+docs/html/
+docs/latex/
